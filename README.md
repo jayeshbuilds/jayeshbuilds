@@ -1,99 +1,31 @@
-<h1 align="center">Hi 👋, I'm Jayesh Prakash Narayan</h1>
+# Hey, I’m Jayesh Prakash Narayan 👋
 
-<h3 align="center">
-🚀 Aspiring Python Backend Developer | FastAPI • Docker • PostgreSQL • Cloud Computing
-</h3>
+I’m a computer science student at **MIT ADT University in Pune**. I build APIs with **Python and FastAPI**, and I like figuring out what happens between a button tap and the response that comes back.
 
-<p align="center">
-Building scalable backend applications with Python and continuously learning modern backend technologies.
-</p>
+[LinkedIn](https://www.linkedin.com/in/jayesh-prakash-narayan-46488122a/) &nbsp; · &nbsp; [Email](mailto:jayeshprakashnarayan64@gmail.com) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/itzz_jayesh13/)
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=jayeshbuilds&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+## What I’m building
 
----
+### [Aural](https://github.com/jayeshbuilds/Aural) &nbsp; · &nbsp; Android audio
 
-## 🚀 About Me
+After seeing a custom app for Realme earbuds, I wanted the same quick controls for my Soundcore R50i NC. That turned into **Aural**, an Android app with an eight-band equalizer, a home screen widget and a spatial audio experiment for local tracks.
 
-- 🎓 B.Tech Computer Science Student at **MIT ADT University, Pune**
-- 🔭 Currently building **Backend APIs using FastAPI**
-- 🌱 Learning **Docker, PostgreSQL, AWS, System Design & Microservices**
-- 💻 Interested in **Backend Development, Cloud Computing & Scalable Systems**
-- 📚 Practicing **Data Structures & Algorithms**
-- 📫 Reach me at **jayeshprakashanarayan64@gmail.com**
-- ⚡ Fun Fact: *I enjoy building backend systems more than designing user interfaces.*
+The part I’m working on now is getting the earbuds to report their settings back over Bluetooth, so the app can confirm what actually changed.
 
----
+[Explore the code](https://github.com/jayeshbuilds/Aural) &nbsp; · &nbsp; [See the interface](https://github.com/jayeshbuilds/Aural/blob/main/preview.png)
 
-<h3 align="left">🌐 Connect with me</h3>
+## More projects
 
-<p align="left">
-<a href="https://www.linkedin.com/in/jayesh-prakash-narayan-46488122a/" target="_blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
+| Project | What I worked on |
+| --- | --- |
+| [Dayzero](https://github.com/jayeshbuilds/Dayzero) | A React and TypeScript app that helps students track when and how they study. |
+| [Full-stack internship](https://github.com/jayeshbuilds/FullStack-Summer-intenship) | Authentication, employee records and an online store built during my internship at Prodigy Infotech. |
+| [LeetCode solutions](https://github.com/jayeshbuilds/LeetCode-Solutions) | My C++ solutions as I practise data structures and algorithms. |
 
-<a href="https://instagram.com/itzz_jayesh13" target="_blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
-</a>
-</p>
+## Backend focus
 
----
+I’m learning how to model data in **PostgreSQL**, package a FastAPI service with **Docker** and deploy it on **AWS**. One question I keep coming back to is when it makes sense to split a single service into smaller ones.
 
-<h3 align="left">💻 Languages & Tools</h3>
+If you’re working on a Python API or tinkering with Bluetooth audio, [I’d love to hear what you’re building](mailto:jayeshprakashnarayan64@gmail.com).
 
-<p align="left">
-
-<a href="https://www.python.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://fastapi.tiangolo.com/" target="_blank">
-<img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.docker.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.postgresql.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45" height="45"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://code.visualstudio.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.linux.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.java.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://cplusplus.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45"/>
-</a>
-
-</p>
-
----
-
-
-
----
-
-<h3 align="center">💡 "Code. Learn. Build. Repeat."</h3>
+<img src="https://komarev.com/ghpvc/?username=jayeshbuilds&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views" />
