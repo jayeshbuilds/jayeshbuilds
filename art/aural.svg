@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="207" viewBox="0 0 94 69" shape-rendering="crispEdges"><title>Aural · headphones and equalizer</title>
+<style>
+ @keyframes pulse{0%,100%{opacity:1}50%{opacity:.22}}
+ @keyframes drift{to{transform:translateX(15px)}}
+ @keyframes train{from{transform:translateX(-260px)}to{transform:translateX(560px)}}
+ @keyframes blink{0%,88%,94%,100%{opacity:1}91%{opacity:0}}
+ @keyframes nod{0%,100%{transform:translateY(0)}50%{transform:translateY(1px)}}
+ @keyframes dash{0%{transform:translate(0,0)}100%{transform:translate(-165px,45px)}}
+ @media(prefers-reduced-motion:no-preference){
+ .cloud{animation:drift 24s steps(15) infinite alternate}
+ .lit{animation:pulse 3s steps(5) infinite}
+ .train{animation:train 15s -6s linear infinite}
+ .eyes{animation:blink 4s infinite}
+ .nod{animation:nod 2s steps(1) infinite}
+ .dash{animation:dash 6s linear infinite}
+ }</style>
+<path fill="#16162c" d="M0 0h94v69h-94Z" />
+<path d="M24 39V25h4v-7h6v-4h7v-2h12v2h7v4h6v7h4v14" stroke="#f99c81" fill="none" stroke-width="4"/>
+<path fill="#ba5d76" d="M19 33h14v23h-14Z" />
+<path fill="#ffae87" d="M21 31h10v23h-10Z" />
+<path fill="#fc735f" d="M23 35h6v16h-6Z" />
+<path fill="#ba5d76" d="M62 33h14v23h-14Z" />
+<path fill="#ffae87" d="M64 31h10v23h-10Z" />
+<path fill="#fc735f" d="M66 35h6v16h-6Z" />
+<path fill="#67ebd0" d="M37 39h2v6h-2Z" class="lit"/>
+<path fill="#67ebd0" d="M40 35h2v14h-2Z" />
+<path fill="#67ebd0" d="M43 30h2v24h-2Z" class="lit"/>
+<path fill="#67ebd0" d="M46 37h2v10h-2Z" />
+<path fill="#67ebd0" d="M49 33h2v18h-2Z" class="lit"/>
+<path fill="#67ebd0" d="M52 36h2v12h-2Z" />
+<path fill="#67ebd0" d="M55 39h2v6h-2Z" class="lit"/>
+</svg>

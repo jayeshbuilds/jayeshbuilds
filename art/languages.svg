@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="406 0 394 196" width="394" height="196" font-family="monospace">
+<rect x="406" y="0" width="394" height="196" fill="#30304b" rx="16"/>
+<rect x="407" y="1" width="392" height="194" fill="#12162b" rx="15"/>
+<text x="428" y="29" font-size="13" fill="#83e8cf">LANGUAGES   /   PUBLIC CODE</text>
+<rect x="428" y="51" width="157.79523518631643" height="14" fill="#9182e8" rx="0"/>
+<rect x="428" y="84" width="10" height="10" fill="#9182e8" rx="2"/>
+<text x="444" y="94" font-size="14" fill="#e6e7ff">TypeScript</text>
+<text x="537" y="94" font-size="14" fill="#9182e8">45.0%</text>
+<rect x="585.7952351863164" y="51" width="88.60134392180818" height="14" fill="#ffd190" rx="0"/>
+<rect x="428" y="117" width="10" height="10" fill="#ffd190" rx="2"/>
+<text x="444" y="127" font-size="14" fill="#e6e7ff">JavaScript</text>
+<text x="537" y="127" font-size="14" fill="#ffd190">25.2%</text>
+<rect x="674.3965791081246" y="51" width="66.33500305436775" height="14" fill="#65decb" rx="0"/>
+<rect x="428" y="150" width="10" height="10" fill="#65decb" rx="2"/>
+<text x="444" y="160" font-size="14" fill="#e6e7ff">CSS</text>
+<text x="537" y="160" font-size="14" fill="#65decb">18.9%</text>
+<rect x="740.7315821624923" y="51" width="17.962614538790472" height="14" fill="#fc886f" rx="0"/>
+<rect x="609" y="84" width="10" height="10" fill="#fc886f" rx="2"/>
+<text x="625" y="94" font-size="14" fill="#e6e7ff">Java</text>
+<text x="718" y="94" font-size="14" fill="#fc886f">5.1%</text>
+<rect x="758.6941967012827" y="51" width="16.507880268784362" height="14" fill="#e6b1df" rx="0"/>
+<rect x="609" y="117" width="10" height="10" fill="#e6b1df" rx="2"/>
+<text x="625" y="127" font-size="14" fill="#e6e7ff">HTML</text>
+<text x="718" y="127" font-size="14" fill="#e6b1df">4.7%</text>
+<rect x="775.2020769700671" y="51" width="3.7979230299328037" height="14" fill="#91afcd" rx="0"/>
+<rect x="609" y="150" width="10" height="10" fill="#91afcd" rx="2"/>
+<text x="625" y="160" font-size="14" fill="#e6e7ff">Other</text>
+<text x="718" y="160" font-size="14" fill="#91afcd">1.1%</text>
+</svg>

@@ -1,31 +1,56 @@
-# Hey, I’m Jayesh Prakash Narayan 👋
+<p align="center">
+  <img src="./art/pune.svg" width="100%" alt="Jayesh builds Python APIs and Android apps in Pune. A pixel cat watches the city at sunset." />
+</p>
 
-I’m a computer science student at **MIT ADT University in Pune**. I build APIs with **Python and FastAPI**, and I like figuring out what happens between a button tap and the response that comes back.
+<h1 align="center">Namaste 🙏 I'm Jayesh Prakash Narayan</h1>
 
-[LinkedIn](https://www.linkedin.com/in/jayesh-prakash-narayan-46488122a/) &nbsp; · &nbsp; [Email](mailto:jayeshprakashnarayan64@gmail.com) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/itzz_jayesh13/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/jayesh-prakash-narayan-46488122a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2365a5?style=for-the-badge" /></a>
+  <a href="mailto:jayeshprakashnarayan64@gmail.com"><img alt="Email Jayesh" src="https://img.shields.io/badge/Email-a44151?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://www.instagram.com/itzz_jayesh13/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-734b99?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" /></a>
+</p>
 
-## What I’m building
+<h2>👋 About me</h2>
 
-### [Aural](https://github.com/jayeshbuilds/Aural) &nbsp; · &nbsp; Android audio
+<img align="right" src="./art/desk.svg" width="34%" alt="A programmer in mint headphones working at two monitors" />
 
-After seeing a custom app for Realme earbuds, I wanted the same quick controls for my Soundcore R50i NC. That turned into **Aural**, an Android app with an eight-band equalizer, a home screen widget and a spatial audio experiment for local tracks.
+<p>I'm a computer science student at <strong>MIT ADT University in Pune</strong>. I build APIs with <strong>Python and FastAPI</strong>. My favourite part is tracing what happens between a tap on a screen and the response that comes back.</p>
 
-The part I’m working on now is getting the earbuds to report their settings back over Bluetooth, so the app can confirm what actually changed.
+<p>Right now I'm learning how to model data in <strong>PostgreSQL</strong>, package a service with <strong>Docker</strong> and deploy it on <strong>AWS</strong>.</p>
 
-[Explore the code](https://github.com/jayeshbuilds/Aural) &nbsp; · &nbsp; [See the interface](https://github.com/jayeshbuilds/Aural/blob/main/preview.png)
+<p>Outside the backend, I tinker with Bluetooth audio. I wanted faster access to my earbuds’ controls, so I built my own Android app.</p>
 
-## More projects
+<img src="https://komarev.com/ghpvc/?username=jayeshbuilds&amp;label=Profile%20views&amp;color=514886&amp;style=flat" alt="Profile views" />
 
-| Project | What I worked on |
-| --- | --- |
-| [Dayzero](https://github.com/jayeshbuilds/Dayzero) | A React and TypeScript app that helps students track when and how they study. |
-| [Full-stack internship](https://github.com/jayeshbuilds/FullStack-Summer-intenship) | Authentication, employee records and an online store built during my internship at Prodigy Infotech. |
-| [LeetCode solutions](https://github.com/jayeshbuilds/LeetCode-Solutions) | My C++ solutions as I practise data structures and algorithms. |
+<br clear="right" />
 
-## Backend focus
+<h2>🚀 Featured projects</h2>
 
-I’m learning how to model data in **PostgreSQL**, package a FastAPI service with **Docker** and deploy it on **AWS**. One question I keep coming back to is when it makes sense to split a single service into smaller ones.
+<table>
+  <tr>
+    <td width="18%" align="center"><a href="https://github.com/jayeshbuilds/Dayzero"><img src="./art/dayzero.svg" width="112" alt="Dayzero calendar" /></a></td>
+    <td><strong><a href="https://github.com/jayeshbuilds/Dayzero">Dayzero</a></strong> &nbsp; <code>React</code> <code>TypeScript</code><br />A tracker that helps students see when they study and which routines stick.</td>
+  </tr>
+  <tr>
+    <td width="18%" align="center"><a href="https://github.com/jayeshbuilds/Aural"><img src="./art/aural.svg" width="112" alt="Aural headphones" /></a></td>
+    <td><strong><a href="https://github.com/jayeshbuilds/Aural">Aural</a></strong> &nbsp; <code>Android</code> <code>Java</code> <code>JavaScript</code><br />An Android companion for Soundcore and wired earphones. Tune an eight-band EQ, switch noise modes on the R50i NC and try spatial audio with local tracks. <a href="https://github.com/jayeshbuilds/Aural/blob/main/preview.png">See the interface ↗</a></td>
+  </tr>
+</table>
 
-If you’re working on a Python API or tinkering with Bluetooth audio, [I’d love to hear what you’re building](mailto:jayeshprakashnarayan64@gmail.com).
+<h2 align="center">🛠️ Languages &amp; tools</h2>
 
-<img src="https://komarev.com/ghpvc/?username=jayeshbuilds&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,aws,mysql,java,cpp,ts,react,git,linux&amp;perline=6&amp;theme=dark" width="412" alt="Python, FastAPI, PostgreSQL, Docker, AWS, MySQL, Java, C++, TypeScript, React, Git and Linux" />
+</p>
+
+<h2 align="center">📊 GitHub activity</h2>
+
+<p align="center">
+  <a href="https://github.com/jayeshbuilds?tab=repositories"><img width="350" src="./art/activity.svg" alt="46 contributions across 12 active days in the last year" /></a>
+  <a href="https://github.com/jayeshbuilds?tab=repositories"><img width="350" src="./art/languages.svg" alt="Top languages by bytes across public repositories are TypeScript, JavaScript and CSS" /></a><br />
+  <sub>Snapshot from 1 January 2027 · Languages by bytes across public repositories</sub>
+</p>
+
+<p align="center">Building a Python API or tinkering with audio? <a href="mailto:jayeshprakashnarayan64@gmail.com">Tell me what you're working on.</a></p>
+
+<img src="./art/rail.svg" width="100%" alt="An evening train crossing Pune" />
